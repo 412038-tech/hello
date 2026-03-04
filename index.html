@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>溫馨的多國語言 Hello World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="lang-switcher">
+            <button onclick="changeLang('zh')">中文</button>
+            <button onclick="changeLang('en')">EN</button>
+            <button onclick="changeLang('jp')">日本語</button>
+        </div>
+        
+        <div class="content">
+            <h1 id="greeting">...</h1>
+            <p id="description">讀取中...</p>
+        </div>
+
+        <div class="footer">
+            <span id="timestamp"></span>
+            <button id="theme-btn" onclick="toggleTheme()">切換心情</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
